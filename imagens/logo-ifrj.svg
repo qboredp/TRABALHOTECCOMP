@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Instituto Federal do Rio de Janeiro">
+  <!-- Fundo quadrado verde institucional -->
+  <rect x="0" y="0" width="120" height="120" fill="#2e9e35" />
+
+  <!-- Circulo branco central -->
+  <circle cx="60" cy="60" r="52" fill="#ffffff" />
+
+  <!-- Simbolo IF: 3 colunas x 4 linhas centradas no topo do circulo -->
+  <!-- Linha 1: circulo vermelho + 2 blocos verdes -->
+  <circle cx="45.5" cy="23.5" r="5.5" fill="#d9251d" />
+  <rect x="54.5" y="18" width="11" height="11" rx="1.5" fill="#2e9e35" />
+  <rect x="68.5" y="18" width="11" height="11" rx="1.5" fill="#2e9e35" />
+
+  <!-- Linha 2: 2 blocos verdes -->
+  <rect x="40" y="32" width="11" height="11" rx="1.5" fill="#2e9e35" />
+  <rect x="54.5" y="32" width="11" height="11" rx="1.5" fill="#2e9e35" />
+
+  <!-- Linha 3: 3 blocos verdes -->
+  <rect x="40" y="46" width="11" height="11" rx="1.5" fill="#2e9e35" />
+  <rect x="54.5" y="46" width="11" height="11" rx="1.5" fill="#2e9e35" />
+  <rect x="68.5" y="46" width="11" height="11" rx="1.5" fill="#2e9e35" />
+
+  <!-- Linha 4: 2 blocos verdes -->
+  <rect x="40" y="60" width="11" height="11" rx="1.5" fill="#2e9e35" />
+  <rect x="54.5" y="60" width="11" height="11" rx="1.5" fill="#2e9e35" />
+
+  <!-- Tipografia institucional IFRJ -->
+  <text x="60" y="84" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.4" fill="#1a1a1a">INSTITUTO</text>
+  <text x="60" y="95.5" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.4" fill="#1a1a1a">FEDERAL</text>
+  <text x="60" y="106" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="8.8" font-weight="500" fill="#222222">Rio de Janeiro</text>
+</svg>
